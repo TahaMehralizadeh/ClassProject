@@ -3,3 +3,17 @@
 @import "flowbite/src/themes/default";
 @plugin "flowbite/plugin";
 @source "../node_modules/flowbite";
+
+
+@font-face {
+  font-family: "primary-font";
+  src: url("../public/Fonts/Alibaba-Regular.5g9OTKTk.woff2");
+}
+@theme {
+  --font-primary: "primary-font";
+}
+@layer base {
+  body,html {
+    @apply font-primary;
+  } 
+}
